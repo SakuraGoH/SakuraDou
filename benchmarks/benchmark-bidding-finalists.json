@@ -1,0 +1,131 @@
+{
+  "format": "sakuradou-benchmark-v1",
+  "created_at": "2026-12-30T14:37:16+00:00",
+  "parameters": {
+    "selfplay_games_per_worker": 8,
+    "gate_blocks_per_worker": 4,
+    "depths": [
+      1
+    ],
+    "gate_depths": [
+      1
+    ],
+    "workers": [
+      14,
+      15,
+      16
+    ],
+    "train_batches": [
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "train_target_samples": 65536,
+    "train_min_timed_steps": 8,
+    "train_warmup_steps": 3,
+    "train_num_workers": 2,
+    "train_amp_dtype": "bfloat16",
+    "selfplay_top_k": 3,
+    "selfplay_search_weight": 0.75,
+    "selfplay_epsilon": 0.05,
+    "gate_top_k": 3,
+    "gate_search_weight": 0.75,
+    "bidding_mode": "call_rob",
+    "bid_gate_epsilon": 0.05,
+    "action_table_sha256": "22b8bf7ad850ad9b5f2713dd1181bf6230d1958275d0f6056a87c0aade5a8213"
+  },
+  "environment": {
+    "hostname": "autodl-container-gqv682jvbu-06f4bad7",
+    "platform": "Linux-5.15.0-25-generic-x86_64-with-glibc2.35",
+    "python": "3.12.3",
+    "torch": "2.12.1+cu130",
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_memory_gib": 31.47540283203125,
+    "cpu_quota_cores": 16.0,
+    "action_count": 26143,
+    "parameters_per_bundle": 52939367
+  },
+  "selfplay": [
+    {
+      "depth": 1,
+      "workers": 14,
+      "games": 112,
+      "samples": 6349,
+      "samples_per_game": 56.6875,
+      "seconds": 16.2822605650872,
+      "games_per_sec": 6.878651742016277,
+      "samples_per_sec": 389.9335706255477,
+      "cpu_cores_used": 12.414599262305655,
+      "cpu_util_percent": 77.59124538941035,
+      "case_dir": "/tmp/sakuradou-benchmark-bidding/selfplay/d1-w14"
+    },
+    {
+      "depth": 1,
+      "workers": 15,
+      "games": 120,
+      "samples": 6848,
+      "samples_per_game": 57.06666666666667,
+      "seconds": 15.131558492779732,
+      "games_per_sec": 7.930445502838319,
+      "samples_per_sec": 452.56409002864007,
+      "cpu_cores_used": 13.326670421703232,
+      "cpu_util_percent": 83.2916901356452,
+      "case_dir": "/tmp/sakuradou-benchmark-bidding/selfplay/d1-w15"
+    },
+    {
+      "depth": 1,
+      "workers": 16,
+      "games": 128,
+      "samples": 7219,
+      "samples_per_game": 56.3984375,
+      "seconds": 16.837287774309516,
+      "games_per_sec": 7.602174513837291,
+      "samples_per_sec": 428.75076418274534,
+      "cpu_cores_used": 13.81145735091747,
+      "cpu_util_percent": 86.32160844323418,
+      "case_dir": "/tmp/sakuradou-benchmark-bidding/selfplay/d1-w16"
+    }
+  ],
+  "gate": [
+    {
+      "depth": 1,
+      "workers": 14,
+      "games": 168,
+      "seconds": 25.474471568129957,
+      "games_per_sec": 6.594837484683206,
+      "candidate_win_rate": 0.6190476190476191,
+      "cpu_cores_used": 12.031811815223456,
+      "cpu_util_percent": 75.1988238451466,
+      "case_dir": "/tmp/sakuradou-benchmark-bidding/gate/d1-w14"
+    },
+    {
+      "depth": 1,
+      "workers": 15,
+      "games": 180,
+      "seconds": 25.72232503723353,
+      "games_per_sec": 6.997812201636001,
+      "candidate_win_rate": 0.6222222222222222,
+      "cpu_cores_used": 13.006141999828374,
+      "cpu_util_percent": 81.28838749892734,
+      "case_dir": "/tmp/sakuradou-benchmark-bidding/gate/d1-w15"
+    },
+    {
+      "depth": 1,
+      "workers": 16,
+      "games": 192,
+      "seconds": 28.07703553326428,
+      "games_per_sec": 6.838328774863996,
+      "candidate_win_rate": 0.625,
+      "cpu_cores_used": 13.91842680602849,
+      "cpu_util_percent": 86.99016753767806,
+      "case_dir": "/tmp/sakuradou-benchmark-bidding/gate/d1-w16"
+    }
+  ],
+  "train": [],
+  "errors": []
+}

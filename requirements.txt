@@ -1,0 +1,6 @@
+# Python dependencies for the training/orchestration side.
+# C++ search uses the LibTorch libraries bundled with this PyTorch install.
+# Validated in this project with Python 3.12, torch 2.12.1+cu130, numpy 2.x.
+torch>=2.6,<3.0
+numpy>=1.26,<3.0
+

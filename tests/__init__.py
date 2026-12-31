@@ -1,0 +1,2 @@
+"""SakuraDou test-suite."""
+

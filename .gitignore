@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Compiled C++ and generated action table
+build/
+cpp/build/
+
+# Runtime artifacts (models, data, logs, state)
+artifacts/
+artifacts-*/
+
+# Local secrets and OS noise
+.env
+*.key
+.DS_Store
+Thumbs.db
